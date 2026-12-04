@@ -91,12 +91,12 @@
             this.updateMemberToolStripMenuItem,
             this.deleteMemeberToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(181, 114);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(176, 92);
             // 
             // showMembersInfoToolStripMenuItem
             // 
             this.showMembersInfoToolStripMenuItem.Name = "showMembersInfoToolStripMenuItem";
-            this.showMembersInfoToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.showMembersInfoToolStripMenuItem.Size = new System.Drawing.Size(175, 22);
             this.showMembersInfoToolStripMenuItem.Text = "Show Member Info";
             this.showMembersInfoToolStripMenuItem.Click += new System.EventHandler(this.showMembersInfoToolStripMenuItem_Click);
             // 
@@ -125,6 +125,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.CornflowerBlue;
             this.ClientSize = new System.Drawing.Size(890, 468);
             this.Controls.Add(this.dgvMembers);
             this.Controls.Add(this.kryptonPanel1);

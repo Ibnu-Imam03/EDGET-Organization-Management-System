@@ -84,6 +84,7 @@
             // 
             // chkStatus
             // 
+            this.chkStatus.Enabled = false;
             this.chkStatus.Location = new System.Drawing.Point(39, 472);
             this.chkStatus.Name = "chkStatus";
             this.chkStatus.Size = new System.Drawing.Size(139, 23);
@@ -134,28 +135,29 @@
             // 
             // button1
             // 
-            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(613, 462);
+            this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button1.Location = new System.Drawing.Point(646, 456);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(104, 33);
+            this.button1.Size = new System.Drawing.Size(144, 39);
             this.button1.TabIndex = 24;
             this.button1.Text = "Close";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click_1);
             // 
             // uC_PersonInfo2
             // 
             this.uC_PersonInfo2.BackColor = System.Drawing.Color.White;
             this.uC_PersonInfo2.Location = new System.Drawing.Point(0, 0);
             this.uC_PersonInfo2.Name = "uC_PersonInfo2";
-            this.uC_PersonInfo2.Size = new System.Drawing.Size(791, 344);
+            this.uC_PersonInfo2.Size = new System.Drawing.Size(861, 344);
             this.uC_PersonInfo2.TabIndex = 25;
+            this.uC_PersonInfo2.Load += new System.EventHandler(this.uC_PersonInfo2_Load);
             // 
             // frmShowFamily
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(791, 528);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
+            this.BackColor = System.Drawing.Color.LightSteelBlue;
+            this.ClientSize = new System.Drawing.Size(856, 508);
             this.Controls.Add(this.uC_PersonInfo2);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.lblStudyYear);
@@ -167,6 +169,7 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.chkStatus);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmShowFamily";
             this.Text = "frmShowMember";
             this.Load += new System.EventHandler(this.frmShowFamily_Load_1);

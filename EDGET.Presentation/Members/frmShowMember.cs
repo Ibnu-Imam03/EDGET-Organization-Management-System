@@ -48,6 +48,7 @@ namespace EDGET.Presentation.Members
             lblJoinDate.Text = Member.JoinDate.ToString("dd/MM/yyyy");
             lblFamilyName.Text = Member.StudentID;
             lblStudyYear.Text = Member.YearOfStudy.ToString();
+            chkStatus.Checked = Member.Status;
         }
         private void button1_Click(object sender, EventArgs e)
         {
@@ -62,6 +63,16 @@ namespace EDGET.Presentation.Members
         }
 
         private void frmShowFamily_Load_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click_1(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void uC_PersonInfo2_Load(object sender, EventArgs e)
         {
 
         }

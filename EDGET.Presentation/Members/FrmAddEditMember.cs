@@ -174,19 +174,19 @@ namespace EDGET.Presentation
 
             if (_Member.Save())
             {
+
                 MessageBox.Show("Member saved successfully!",
                     "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                DialogResult = DialogResult.OK;
-                Close();
+
             }
             else
             {
                 MessageBox.Show("Failed to save member!",
                     "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-
             FrmAddEditMember_Load(null, null);
+
         }
 
         private void btnClose_Click_1(object sender, EventArgs e)

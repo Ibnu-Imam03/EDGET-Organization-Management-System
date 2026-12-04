@@ -2,7 +2,7 @@
 using System;
 using System.Data;
 using System.Data.SqlClient;
-
+using System.Windows.Forms;
 namespace EDGET.DataAccess
 {
     public class ClsPersonDataAccess
@@ -31,64 +31,88 @@ namespace EDGET.DataAccess
         }
 
 
-        public static bool UpdatePerson(int ID, string FullName, string Sex, string TelegramUserName)
+        public static bool UpdatePerson(int ID,string FullName,string Sex,string TelegramUserName,string Phone1 = null,string Phone2 = null,string Phone3 = null,string Phone4 = null)
         {
-            string query = @"UPDATE Person SET FullName = @FullName, Sex = @Sex, TelegramUserName = @TelegramUserName WHERE PersonID = @ID";
-
             try
             {
                 using (SqlConnection connection = DbConnectionFactory.GetConnection())
+                using (SqlCommand command = new SqlCommand("SP_UpdatePerson", connection))
                 {
-                    using (SqlCommand command = new SqlCommand(query, connection))
-                    {
-                        // Best practice: specify parameter types and sizes
-                        // to match the actual SQL Server column definitions.
-                        command.Parameters.Add("@ID", SqlDbType.Int).Value = ID;
-                        command.Parameters.Add("@FullName", SqlDbType.NVarChar, 100).Value = FullName;
-                        command.Parameters.Add("@Sex", SqlDbType.NVarChar, 20).Value = Sex;
-                        command.Parameters.Add("@TelegramUserName", SqlDbType.NVarChar, 100).Value = TelegramUserName;
+                    command.CommandType = CommandType.StoredProcedure;
 
-                        connection.Open();
+                    command.Parameters.Add("@PersonID", SqlDbType.Int).Value = ID;
+                    command.Parameters.Add("@FullName", SqlDbType.NVarChar, 100).Value = FullName;
+                    command.Parameters.Add("@Sex", SqlDbType.NVarChar, 20).Value = Sex;
+                    command.Parameters.Add("@TelegramUserName", SqlDbType.NVarChar, 100).Value = TelegramUserName;
 
-                        int rowsAffected = command.ExecuteNonQuery();
+                    command.Parameters.Add("@Phone1", SqlDbType.NVarChar, 20).Value = (object)Phone1 ?? DBNull.Value;
+                    command.Parameters.Add("@Phone2", SqlDbType.NVarChar, 20).Value = (object)Phone2 ?? DBNull.Value;
+                    command.Parameters.Add("@Phone3", SqlDbType.NVarChar, 20).Value = (object)Phone3 ?? DBNull.Value;
+                    command.Parameters.Add("@Phone4", SqlDbType.NVarChar, 20).Value = (object)Phone4 ?? DBNull.Value;
 
-                        // True means at least one row was affected.
-                        return rowsAffected > 0;
-                    }
+                    SqlParameter returnParameter =
+                        command.Parameters.Add("@ReturnValue", SqlDbType.Int);      
+
+                    returnParameter.Direction = ParameterDirection.ReturnValue;
+
+                    connection.Open();
+
+                    command.ExecuteNonQuery();
+
+                    return (int)returnParameter.Value == 1;
                 }
             }
-            catch (Exception)
+            catch (Exception ex)
             {
-                // Best practice: don't silently hide database errors.
+                MessageBox.Show(ex.Message, "Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+
                 return false;
             }
         }
-
-
         public static bool DeletePerson(int ID)
         {
             try
             {
                 using (SqlConnection conn = DbConnectionFactory.GetConnection())
                 {
-                    string query = "DELETE Person WHERE PersonID =@ID";
-                    using (SqlCommand command = new SqlCommand(query, conn))
+                    using (SqlCommand command = new SqlCommand("SP_DeletePerson", conn))
                     {
-                        command.Parameters.Add("@ID", SqlDbType.Int).Value = ID;
+                        command.CommandType = CommandType.StoredProcedure;
+
+                        command.Parameters.Add("@PersonID", SqlDbType.Int).Value = ID;
+
+                        SqlParameter returnParameter =command.Parameters.Add("@ReturnValue", SqlDbType.Int);
+
+                        returnParameter.Direction = ParameterDirection.ReturnValue;
+
                         conn.Open();
 
-                        return command.ExecuteNonQuery() > 0;
+                        command.ExecuteNonQuery();
+
+                        if ((int)returnParameter.Value == 1)
+                        {
+                           
+
+                            return true;
+                        }
+                        else
+                        {
+                           
+
+                            return false;
+                        }
                     }
                 }
             }
-            catch 
+            catch (Exception ex)
             {
-                return false; 
+               
+
+                return false;
             }
         }
-
-        public static int AddNewPerson(string FullName, string Sex, string TelegramUserName,
-                                string Phone1, string Phone2, string Phone3, string Phone4)
+        public static int AddNewPerson(string FullName,string Sex,string TelegramUserName,string Phone1,string Phone2,string Phone3,string Phone4)
         {
             try
             {
@@ -97,10 +121,11 @@ namespace EDGET.DataAccess
                 {
                     cmd.CommandType = CommandType.StoredProcedure;
 
-                    cmd.Parameters.Add("@FullName", SqlDbType.NVarChar, 100).Value = FullName;
-                    cmd.Parameters.Add("@Sex", SqlDbType.NVarChar, 20).Value = Sex;
-                    cmd.Parameters.Add("@TelegramUserName", SqlDbType.NVarChar, 100).Value =
-                        string.IsNullOrWhiteSpace(TelegramUserName) ? (object)DBNull.Value : TelegramUserName;
+                    cmd.Parameters.Add("@FullName", SqlDbType.NVarChar, 100).Value = FullName.Trim();
+                    cmd.Parameters.Add("@Sex", SqlDbType.NVarChar, 20).Value = Sex.Trim();
+
+                    cmd.Parameters.Add("@TelegramUserName", SqlDbType.NVarChar, 100).Value =string.IsNullOrWhiteSpace(TelegramUserName)
+                        ? (object)DBNull.Value : TelegramUserName.Trim();
 
                     cmd.Parameters.Add("@Phone1", SqlDbType.NVarChar, 20).Value =
                         string.IsNullOrWhiteSpace(Phone1) ? (object)DBNull.Value : Phone1.Trim();
@@ -124,7 +149,6 @@ namespace EDGET.DataAccess
                 return -1;
             }
         }
-
         public static bool GetPersonByID(int ID, ref string FullName, ref string Sex, ref string TelegramUserName, ref string Phone1, ref string Phone2, ref string Phone3, ref string Phone4)
         {
             try

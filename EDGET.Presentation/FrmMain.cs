@@ -37,8 +37,9 @@ namespace EDGET.Presentation
         {
             pnlSidebar.Visible = false;
 
-            FrmListOfPeople frm = new FrmListOfPeople();
-            frm.Show(); 
+            //FrmListOfPeople frm = new FrmListOfPeople();
+            //frm.Show();
+            LoadFormInPanel(new FrmListOfPeople());
 
         }
 

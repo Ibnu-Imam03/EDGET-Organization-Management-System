@@ -10,4 +10,8 @@
 		<ProjectReference Include="..\EDGET.DataAccess\EDGET.DataAccess.csproj" />
 	</ItemGroup>
 
+	<ItemGroup>
+	  <Reference Include="System.Windows.Forms" />
+	</ItemGroup>
+
 </Project>

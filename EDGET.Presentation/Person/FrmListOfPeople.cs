@@ -83,9 +83,8 @@ namespace EDGET.Presentation
             if (MessageBox.Show($"Are you sure you want to delete '{fullName}'?", "Confirm Delete",MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
                 return;
 
-            ClsPersonBusiness person = new ClsPersonBusiness();
 
-            if (person.DeletePerson(personID))
+            if (ClsPersonBusiness.DeletePerson(personID))
             {
                 MessageBox.Show("Person deleted successfully.", "Success",MessageBoxButtons.OK, MessageBoxIcon.Information);
 

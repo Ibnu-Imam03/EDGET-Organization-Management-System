@@ -1,6 +1,7 @@
 ﻿
 using System.Data;
 using EDGET.DataAccess;
+using System.Windows.Forms;
 
 namespace EDGET.Business
 {
@@ -57,7 +58,7 @@ namespace EDGET.Business
         private bool UpdatePerson()
         {
             return ClsPersonDataAccess.UpdatePerson(
-                PersonID, FullName, Gender, TelegramUserName);
+                PersonID, FullName, Gender, TelegramUserName, Phone1, Phone2, Phone3, Phone4);
         }
 
         private bool AddNewPerson()
@@ -74,7 +75,7 @@ namespace EDGET.Business
             return false;
         }
 
-        public bool DeletePerson(int PersonID)
+        public static bool DeletePerson(int PersonID)
         {
             return ClsPersonDataAccess.DeletePerson(PersonID);
         }

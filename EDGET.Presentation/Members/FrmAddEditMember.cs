@@ -140,6 +140,10 @@ namespace EDGET.Presentation
                 txtPersonID.Focus();
                 return;
             }
+            else{
+                MessageBox.Show($"Person ID: {_Person.PersonID}\n" +$"Full Name: {_Person.FullName}","Person Information",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
         }
 
         private void AddNewPerson_OnPersonSaved(int PersonID)
@@ -182,10 +186,12 @@ namespace EDGET.Presentation
             }
             else
             {
-                MessageBox.Show("Failed to save member!",
-                    "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"Member already exists!\n\n" +$"Name: {_Member.PersonInfo.FullName}\n" +$"ID: {_Member.PersonID}",
+                    "Duplicate Member",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
             }
-            FrmAddEditMember_Load(null, null);
+            this.Close();
 
         }
 

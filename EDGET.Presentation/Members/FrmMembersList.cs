@@ -39,7 +39,9 @@ namespace EDGET.Presentation.Members
         private void addNewMemberToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FrmAddEditMember frm = new FrmAddEditMember();
-            frm.Show();
+            frm.ShowDialog();
+            FrmMembersList_Load(null, null);
+
         }
 
         private void updateMemberToolStripMenuItem_Click(object sender, EventArgs e)
@@ -51,6 +53,8 @@ namespace EDGET.Presentation.Members
             {
                 frm.ShowDialog();
             }
+            FrmMembersList_Load(null, null);
+
         }
 
         private void deleteMemeberToolStripMenuItem_Click(object sender, EventArgs e)

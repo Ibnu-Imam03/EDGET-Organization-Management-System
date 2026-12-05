@@ -45,10 +45,14 @@
             this.txtPhone4 = new Krypton.Toolkit.KryptonTextBox();
             this.kryptonPanel2 = new Krypton.Toolkit.KryptonPanel();
             this.label2 = new System.Windows.Forms.Label();
+            this.kryptonPanel3 = new Krypton.Toolkit.KryptonPanel();
+            this.label3 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.kryptonPanel1)).BeginInit();
             this.kryptonPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.kryptonPanel2)).BeginInit();
             this.kryptonPanel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.kryptonPanel3)).BeginInit();
+            this.kryptonPanel3.SuspendLayout();
             this.SuspendLayout();
             // 
             // kryptonLabel2
@@ -205,6 +209,28 @@
             this.label2.TabIndex = 3;
             this.label2.Text = "Person Info";
             // 
+            // kryptonPanel3
+            // 
+            this.kryptonPanel3.Controls.Add(this.label3);
+            this.kryptonPanel3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.kryptonPanel3.Location = new System.Drawing.Point(0, 0);
+            this.kryptonPanel3.Name = "kryptonPanel3";
+            this.kryptonPanel3.Size = new System.Drawing.Size(791, 344);
+            this.kryptonPanel3.StateCommon.Color1 = System.Drawing.Color.LightSteelBlue;
+            this.kryptonPanel3.TabIndex = 15;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.Font = new System.Drawing.Font("Constantia", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.ForeColor = System.Drawing.Color.White;
+            this.label3.Location = new System.Drawing.Point(44, 31);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(175, 36);
+            this.label3.TabIndex = 3;
+            this.label3.Text = "Person Info";
+            // 
             // UC_PersonInfo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -224,6 +250,7 @@
             this.Controls.Add(this.kryptonLabel3);
             this.Controls.Add(this.kryptonLabel2);
             this.Controls.Add(this.kryptonPanel1);
+            this.Controls.Add(this.kryptonPanel3);
             this.Name = "UC_PersonInfo";
             this.Size = new System.Drawing.Size(791, 344);
             this.Load += new System.EventHandler(this.UC_PersonInfo_Load);
@@ -233,6 +260,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.kryptonPanel2)).EndInit();
             this.kryptonPanel2.ResumeLayout(false);
             this.kryptonPanel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.kryptonPanel3)).EndInit();
+            this.kryptonPanel3.ResumeLayout(false);
+            this.kryptonPanel3.PerformLayout();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -256,5 +286,7 @@
         private Krypton.Toolkit.KryptonTextBox txtPhone4;
         private Krypton.Toolkit.KryptonPanel kryptonPanel2;
         private System.Windows.Forms.Label label2;
+        private Krypton.Toolkit.KryptonPanel kryptonPanel3;
+        private System.Windows.Forms.Label label3;
     }
 }

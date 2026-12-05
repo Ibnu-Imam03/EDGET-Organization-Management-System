@@ -143,10 +143,10 @@
     <Compile Include="Person\ShowPersonInfo.Designer.cs">
       <DependentUpon>ShowPersonInfo.cs</DependentUpon>
     </Compile>
-    <Compile Include="UC_PersonInfo.cs">
+    <Compile Include="Person\UserControle\UC_PersonInfo.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="UC_PersonInfo.Designer.cs">
+    <Compile Include="Person\UserControle\UC_PersonInfo.Designer.cs">
       <DependentUpon>UC_PersonInfo.cs</DependentUpon>
     </Compile>
     <EmbeddedResource Include="Family\frmAddEditFamily.resx">
@@ -188,7 +188,7 @@
     <EmbeddedResource Include="Person\ShowPersonInfo.resx">
       <DependentUpon>ShowPersonInfo.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="UC_PersonInfo.resx">
+    <EmbeddedResource Include="Person\UserControle\UC_PersonInfo.resx">
       <DependentUpon>UC_PersonInfo.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />

@@ -81,6 +81,24 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Children\AddEditChildren.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Children\AddEditChildren.Designer.cs">
+      <DependentUpon>AddEditChildren.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Children\frmListOfChildren.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Children\frmListOfChildren.Designer.cs">
+      <DependentUpon>frmListOfChildren.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Children\frmShowChildren.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Children\frmShowChildren.Designer.cs">
+      <DependentUpon>frmShowChildren.cs</DependentUpon>
+    </Compile>
     <Compile Include="Family\frmAddEditFamily.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -149,6 +167,9 @@
     <Compile Include="Person\UserControle\UC_PersonInfo.Designer.cs">
       <DependentUpon>UC_PersonInfo.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Children\frmShowChildren.resx">
+      <DependentUpon>frmShowChildren.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Family\frmAddEditFamily.resx">
       <DependentUpon>frmAddEditFamily.cs</DependentUpon>
     </EmbeddedResource>
@@ -211,8 +232,6 @@
       <Name>EDGET.Business</Name>
     </ProjectReference>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Children\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

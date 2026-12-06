@@ -71,5 +71,10 @@ namespace EDGET.Presentation
         {
             label1.BackColor = Color.Transparent;
         }
+
+        private void kryptonPanel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

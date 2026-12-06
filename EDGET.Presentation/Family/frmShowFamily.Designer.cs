@@ -113,7 +113,7 @@
             // 
             // kryptonButton1
             // 
-            this.kryptonButton1.Location = new System.Drawing.Point(542, 424);
+            this.kryptonButton1.Location = new System.Drawing.Point(644, 424);
             this.kryptonButton1.Name = "kryptonButton1";
             this.kryptonButton1.Size = new System.Drawing.Size(125, 39);
             this.kryptonButton1.StateCommon.Back.Color1 = System.Drawing.Color.White;

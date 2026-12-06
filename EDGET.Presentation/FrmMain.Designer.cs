@@ -32,6 +32,7 @@
             this.label1 = new System.Windows.Forms.Label();
             this.btnMenu = new Krypton.Toolkit.KryptonButton();
             this.pnlSidebar = new Krypton.Toolkit.KryptonPanel();
+            this.btnFamily = new Krypton.Toolkit.KryptonButton();
             this.btnEvents = new Krypton.Toolkit.KryptonButton();
             this.btnDocuments = new Krypton.Toolkit.KryptonButton();
             this.btnZiyara = new Krypton.Toolkit.KryptonButton();
@@ -42,7 +43,6 @@
             this.btnMembers = new Krypton.Toolkit.KryptonButton();
             this.btnDashboard = new Krypton.Toolkit.KryptonButton();
             this.pnlContent = new Krypton.Toolkit.KryptonPanel();
-            this.btnFamily = new Krypton.Toolkit.KryptonButton();
             ((System.ComponentModel.ISupportInitialize)(this.pnlHeader)).BeginInit();
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pnlSidebar)).BeginInit();
@@ -105,6 +105,22 @@
             this.pnlSidebar.Size = new System.Drawing.Size(233, 442);
             this.pnlSidebar.StateCommon.Color1 = System.Drawing.Color.Cyan;
             this.pnlSidebar.TabIndex = 1;
+            // 
+            // btnFamily
+            // 
+            this.btnFamily.Location = new System.Drawing.Point(46, 144);
+            this.btnFamily.Name = "btnFamily";
+            this.btnFamily.Size = new System.Drawing.Size(118, 25);
+            this.btnFamily.StateCommon.Back.Color1 = System.Drawing.Color.Cyan;
+            this.btnFamily.StateCommon.Back.Color2 = System.Drawing.Color.Cyan;
+            this.btnFamily.StateCommon.Border.DrawBorders = Krypton.Toolkit.PaletteDrawBorders.None;
+            this.btnFamily.StateCommon.Content.ShortText.Color1 = System.Drawing.Color.Red;
+            this.btnFamily.StateCommon.Content.ShortText.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnFamily.StateTracking.Back.Color1 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
+            this.btnFamily.TabIndex = 9;
+            this.btnFamily.Values.DropDownArrowColor = System.Drawing.Color.Empty;
+            this.btnFamily.Values.Text = "Family";
+            this.btnFamily.Click += new System.EventHandler(this.btnFamily_Click);
             // 
             // btnEvents
             // 
@@ -195,6 +211,7 @@
             this.btnChildren.TabIndex = 3;
             this.btnChildren.Values.DropDownArrowColor = System.Drawing.Color.Empty;
             this.btnChildren.Values.Text = "Children";
+            this.btnChildren.Click += new System.EventHandler(this.btnChildren_Click);
             // 
             // btnPeople
             // 
@@ -252,22 +269,6 @@
             this.pnlContent.Name = "pnlContent";
             this.pnlContent.Size = new System.Drawing.Size(691, 442);
             this.pnlContent.TabIndex = 2;
-            // 
-            // btnFamily
-            // 
-            this.btnFamily.Location = new System.Drawing.Point(46, 144);
-            this.btnFamily.Name = "btnFamily";
-            this.btnFamily.Size = new System.Drawing.Size(118, 25);
-            this.btnFamily.StateCommon.Back.Color1 = System.Drawing.Color.Cyan;
-            this.btnFamily.StateCommon.Back.Color2 = System.Drawing.Color.Cyan;
-            this.btnFamily.StateCommon.Border.DrawBorders = Krypton.Toolkit.PaletteDrawBorders.None;
-            this.btnFamily.StateCommon.Content.ShortText.Color1 = System.Drawing.Color.Red;
-            this.btnFamily.StateCommon.Content.ShortText.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnFamily.StateTracking.Back.Color1 = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(192)))));
-            this.btnFamily.TabIndex = 9;
-            this.btnFamily.Values.DropDownArrowColor = System.Drawing.Color.Empty;
-            this.btnFamily.Values.Text = "Family";
-            this.btnFamily.Click += new System.EventHandler(this.btnFamily_Click);
             // 
             // FrmMain
             // 

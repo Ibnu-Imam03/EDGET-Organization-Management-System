@@ -37,14 +37,14 @@
             this.txtSex = new Krypton.Toolkit.KryptonTextBox();
             this.txtTelegramUsername = new Krypton.Toolkit.KryptonTextBox();
             this.kryptonPanel1 = new Krypton.Toolkit.KryptonPanel();
+            this.kryptonPanel2 = new Krypton.Toolkit.KryptonPanel();
+            this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.txtPhone1 = new Krypton.Toolkit.KryptonTextBox();
             this.kryptonLabel1 = new Krypton.Toolkit.KryptonLabel();
             this.txtPhone2 = new Krypton.Toolkit.KryptonTextBox();
             this.txtPhone3 = new Krypton.Toolkit.KryptonTextBox();
             this.txtPhone4 = new Krypton.Toolkit.KryptonTextBox();
-            this.kryptonPanel2 = new Krypton.Toolkit.KryptonPanel();
-            this.label2 = new System.Windows.Forms.Label();
             this.kryptonPanel3 = new Krypton.Toolkit.KryptonPanel();
             this.label3 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.kryptonPanel1)).BeginInit();
@@ -135,6 +135,29 @@
             this.kryptonPanel1.Size = new System.Drawing.Size(791, 85);
             this.kryptonPanel1.TabIndex = 9;
             // 
+            // kryptonPanel2
+            // 
+            this.kryptonPanel2.Controls.Add(this.label2);
+            this.kryptonPanel2.Dock = System.Windows.Forms.DockStyle.Top;
+            this.kryptonPanel2.Location = new System.Drawing.Point(0, 0);
+            this.kryptonPanel2.Name = "kryptonPanel2";
+            this.kryptonPanel2.Size = new System.Drawing.Size(791, 98);
+            this.kryptonPanel2.StateCommon.Color1 = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(170)))));
+            this.kryptonPanel2.TabIndex = 3;
+            this.kryptonPanel2.Paint += new System.Windows.Forms.PaintEventHandler(this.kryptonPanel2_Paint);
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("Constantia", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.White;
+            this.label2.Location = new System.Drawing.Point(44, 31);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(175, 36);
+            this.label2.TabIndex = 3;
+            this.label2.Text = "Person Info";
+            // 
             // label1
             // 
             this.label1.AutoSize = true;
@@ -186,28 +209,6 @@
             this.txtPhone4.ReadOnly = true;
             this.txtPhone4.Size = new System.Drawing.Size(119, 23);
             this.txtPhone4.TabIndex = 14;
-            // 
-            // kryptonPanel2
-            // 
-            this.kryptonPanel2.Controls.Add(this.label2);
-            this.kryptonPanel2.Dock = System.Windows.Forms.DockStyle.Top;
-            this.kryptonPanel2.Location = new System.Drawing.Point(0, 0);
-            this.kryptonPanel2.Name = "kryptonPanel2";
-            this.kryptonPanel2.Size = new System.Drawing.Size(791, 98);
-            this.kryptonPanel2.StateCommon.Color1 = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(105)))), ((int)(((byte)(170)))));
-            this.kryptonPanel2.TabIndex = 3;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.BackColor = System.Drawing.Color.Transparent;
-            this.label2.Font = new System.Drawing.Font("Constantia", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.White;
-            this.label2.Location = new System.Drawing.Point(44, 31);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(175, 36);
-            this.label2.TabIndex = 3;
-            this.label2.Text = "Person Info";
             // 
             // kryptonPanel3
             // 

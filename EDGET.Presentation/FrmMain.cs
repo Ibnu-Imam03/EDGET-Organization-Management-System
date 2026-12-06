@@ -1,5 +1,6 @@
 ﻿
 using EDGET.Business;
+using EDGET.Presentation.Children;
 using EDGET.Presentation.Family;
 using EDGET.Presentation.Members;
 using System;
@@ -70,6 +71,13 @@ namespace EDGET.Presentation
             //FrmListFamilies frm = new FrmListFamilies();
 
             //frm.Show();
+        }
+
+        private void btnChildren_Click(object sender, EventArgs e)
+        {
+            
+            pnlSidebar.Visible = false;
+            LoadFormInPanel(new frmListOfChildren());
         }
     }
 }

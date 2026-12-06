@@ -14,13 +14,7 @@ namespace EDGET.Business
         public string Address { get; set; }
         public string Situation { get; set; }
 
-        public ClsPersonBusiness Person
-        {
-            get
-            {
-                return ClsPersonBusiness.GetPersonByID(PersonID);
-            }
-        }
+        public ClsPersonBusiness Person { get; set;}
         public ClsFamilyBusiness()
         {
             FamilyID = -1;
@@ -40,10 +34,10 @@ namespace EDGET.Business
             this.FamilyName = FamilyName;
             this.Address = Address;
             this.Situation = Situation;
-
-            _Mode = enMode.Update;
+            this.Person = ClsPersonBusiness.GetPersonByID(PersonID);
         }
 
+       
         public static DataTable GetAllFamilies()
         {
             return ClsFamilyDataAccess.GetAllFamilies();
@@ -57,8 +51,7 @@ namespace EDGET.Business
 
         private bool AddNewFamily()
         {
-            int ID = ClsFamilyDataAccess.AddNewFamily(
-                PersonID, FamilyName, Address, Situation);
+            int ID = ClsFamilyDataAccess.AddNewFamily(PersonID, FamilyName, Address, Situation);
 
             if (ID != -1)
             {

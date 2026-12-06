@@ -6,20 +6,20 @@ namespace EDGET.Presentation.Family
 {
     public partial class frmShowFamily : Form
     {
+        private int _FamilyID = 0;
         public frmShowFamily(int FamilyID)
         {
             InitializeComponent();
-            LoadFamily(FamilyID);
+            _FamilyID = FamilyID;
         }
 
-        private void LoadFamily(int FamilyID)
+        private void LoadFamily()
         {
-            ClsFamilyBusiness Family =ClsFamilyBusiness.GetFamilyByID(FamilyID);
+            ClsFamilyBusiness Family =ClsFamilyBusiness.GetFamilyByID(_FamilyID);
 
             if (Family == null)
             {
                 MessageBox.Show("Family not found!","Not Found",MessageBoxButtons.OK,MessageBoxIcon.Warning);
-
                 this.Close();
                 return;
             }
@@ -60,7 +60,7 @@ namespace EDGET.Presentation.Family
 
         private void frmShowFamily_Load(object sender, EventArgs e)
         {
-
+            LoadFamily();
         }
     }
 }

@@ -28,54 +28,50 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.uC_PersonInfo1 = new EDGET.Presentation.UC_PersonInfo();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
+            this.txtFamilyID = new System.Windows.Forms.TextBox();
+            this.txtAge = new System.Windows.Forms.TextBox();
+            this.txtSchoolName = new System.Windows.Forms.TextBox();
+            this.txtGrade = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.btnViewFamily = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
+            this.uC_PersonInfo1 = new EDGET.Presentation.UC_PersonInfo();
             this.SuspendLayout();
             // 
-            // uC_PersonInfo1
+            // txtFamilyID
             // 
-            this.uC_PersonInfo1.BackColor = System.Drawing.Color.LightSteelBlue;
-            this.uC_PersonInfo1.Location = new System.Drawing.Point(-3, -2);
-            this.uC_PersonInfo1.Name = "uC_PersonInfo1";
-            this.uC_PersonInfo1.Size = new System.Drawing.Size(791, 344);
-            this.uC_PersonInfo1.TabIndex = 0;
+            this.txtFamilyID.Enabled = false;
+            this.txtFamilyID.Location = new System.Drawing.Point(138, 354);
+            this.txtFamilyID.Name = "txtFamilyID";
+            this.txtFamilyID.Size = new System.Drawing.Size(154, 20);
+            this.txtFamilyID.TabIndex = 1;
             // 
-            // textBox1
+            // txtAge
             // 
-            this.textBox1.Location = new System.Drawing.Point(138, 354);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(154, 20);
-            this.textBox1.TabIndex = 1;
+            this.txtAge.Enabled = false;
+            this.txtAge.Location = new System.Drawing.Point(136, 398);
+            this.txtAge.Name = "txtAge";
+            this.txtAge.Size = new System.Drawing.Size(154, 20);
+            this.txtAge.TabIndex = 2;
             // 
-            // textBox2
+            // txtSchoolName
             // 
-            this.textBox2.Location = new System.Drawing.Point(136, 398);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(154, 20);
-            this.textBox2.TabIndex = 2;
+            this.txtSchoolName.Enabled = false;
+            this.txtSchoolName.Location = new System.Drawing.Point(133, 442);
+            this.txtSchoolName.Name = "txtSchoolName";
+            this.txtSchoolName.Size = new System.Drawing.Size(179, 20);
+            this.txtSchoolName.TabIndex = 3;
             // 
-            // textBox4
+            // txtGrade
             // 
-            this.textBox4.Location = new System.Drawing.Point(133, 442);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(179, 20);
-            this.textBox4.TabIndex = 3;
-            // 
-            // textBox5
-            // 
-            this.textBox5.Location = new System.Drawing.Point(405, 399);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(101, 20);
-            this.textBox5.TabIndex = 4;
+            this.txtGrade.Enabled = false;
+            this.txtGrade.Location = new System.Drawing.Point(405, 399);
+            this.txtGrade.Name = "txtGrade";
+            this.txtGrade.Size = new System.Drawing.Size(101, 20);
+            this.txtGrade.TabIndex = 4;
             // 
             // label1
             // 
@@ -128,6 +124,7 @@
             this.btnViewFamily.TabIndex = 10;
             this.btnViewFamily.Text = "View Family";
             this.btnViewFamily.UseVisualStyleBackColor = false;
+            this.btnViewFamily.Click += new System.EventHandler(this.btnViewFamily_Click);
             // 
             // button2
             // 
@@ -140,6 +137,16 @@
             this.button2.TabIndex = 11;
             this.button2.Text = "Close";
             this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
+            // 
+            // uC_PersonInfo1
+            // 
+            this.uC_PersonInfo1.BackColor = System.Drawing.Color.LightSteelBlue;
+            this.uC_PersonInfo1.Location = new System.Drawing.Point(-3, -2);
+            this.uC_PersonInfo1.Name = "uC_PersonInfo1";
+            this.uC_PersonInfo1.Size = new System.Drawing.Size(791, 344);
+            this.uC_PersonInfo1.TabIndex = 0;
+            this.uC_PersonInfo1.Load += new System.EventHandler(this.uC_PersonInfo1_Load);
             // 
             // frmShowChildren
             // 
@@ -153,10 +160,10 @@
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label1);
-            this.Controls.Add(this.textBox5);
-            this.Controls.Add(this.textBox4);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.txtGrade);
+            this.Controls.Add(this.txtSchoolName);
+            this.Controls.Add(this.txtAge);
+            this.Controls.Add(this.txtFamilyID);
             this.Controls.Add(this.uC_PersonInfo1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
             this.Name = "frmShowChildren";
@@ -170,10 +177,10 @@
         #endregion
 
         private UC_PersonInfo uC_PersonInfo1;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox5;
+        private System.Windows.Forms.TextBox txtFamilyID;
+        private System.Windows.Forms.TextBox txtAge;
+        private System.Windows.Forms.TextBox txtSchoolName;
+        private System.Windows.Forms.TextBox txtGrade;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;

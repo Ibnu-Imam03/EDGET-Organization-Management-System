@@ -167,6 +167,12 @@
     <Compile Include="Person\UserControle\UC_PersonInfo.Designer.cs">
       <DependentUpon>UC_PersonInfo.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Children\AddEditChildren.resx">
+      <DependentUpon>AddEditChildren.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Children\frmListOfChildren.resx">
+      <DependentUpon>frmListOfChildren.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Children\frmShowChildren.resx">
       <DependentUpon>frmShowChildren.cs</DependentUpon>
     </EmbeddedResource>

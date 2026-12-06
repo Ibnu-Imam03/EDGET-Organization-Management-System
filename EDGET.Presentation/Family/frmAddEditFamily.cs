@@ -9,7 +9,7 @@ namespace EDGET.Presentation.Family
         private ClsFamilyBusiness _Family;
         private ClsPersonBusiness _Person;
 
-
+        public event Action<int> FamilyCreated;
         public frmAddEditFamily()
         {
             InitializeComponent();
@@ -146,6 +146,8 @@ namespace EDGET.Presentation.Family
 
             if (_Family.Save())
             {
+                FamilyCreated?.Invoke(_Family.FamilyID);
+
                 MessageBox.Show("Family saved successfully!",
                     "Success", MessageBoxButtons.OK,
                     MessageBoxIcon.Information);

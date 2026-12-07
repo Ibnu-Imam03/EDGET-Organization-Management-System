@@ -136,6 +136,7 @@
             this.btnEvents.TabIndex = 8;
             this.btnEvents.Values.DropDownArrowColor = System.Drawing.Color.Empty;
             this.btnEvents.Values.Text = "Events";
+            this.btnEvents.Click += new System.EventHandler(this.btnEvents_Click);
             // 
             // btnDocuments
             // 

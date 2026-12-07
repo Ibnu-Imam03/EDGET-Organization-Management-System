@@ -92,7 +92,7 @@ namespace EDGET.DataAccess
                 using (SqlConnection conn = DbConnectionFactory.GetConnection())
                 using (SqlCommand cmd = new SqlCommand(@"INSERT INTO Child (PersonID, FamilyID, Age, Grade, SchoolName)
                                                          VALUES (@PersonID, @FamilyID, @Age, @Grade, @SchoolName);
-                                                         SELECT CAST(SCOPE_IDENTITY() AS INT);", conn))
+                                                         SELECT CAST(SCOPE_IDENTITY() AS INT);", conn))   
                 {
                     cmd.Parameters.Add("@PersonID", SqlDbType.Int).Value = PersonID;
                     cmd.Parameters.Add("@FamilyID", SqlDbType.Int).Value = FamilyID;

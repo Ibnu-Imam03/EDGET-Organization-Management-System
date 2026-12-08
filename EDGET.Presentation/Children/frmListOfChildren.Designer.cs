@@ -74,33 +74,33 @@
             this.updateChildToolStripMenuItem,
             this.deleteChildToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(181, 114);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(155, 92);
             // 
             // showChildrenToolStripMenuItem
             // 
             this.showChildrenToolStripMenuItem.Name = "showChildrenToolStripMenuItem";
-            this.showChildrenToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.showChildrenToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.showChildrenToolStripMenuItem.Text = "Show Child";
             this.showChildrenToolStripMenuItem.Click += new System.EventHandler(this.showChildrenToolStripMenuItem_Click);
             // 
             // addNewChildToolStripMenuItem
             // 
             this.addNewChildToolStripMenuItem.Name = "addNewChildToolStripMenuItem";
-            this.addNewChildToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.addNewChildToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.addNewChildToolStripMenuItem.Text = "Add New Child";
             this.addNewChildToolStripMenuItem.Click += new System.EventHandler(this.addNewChildToolStripMenuItem_Click);
             // 
             // updateChildToolStripMenuItem
             // 
             this.updateChildToolStripMenuItem.Name = "updateChildToolStripMenuItem";
-            this.updateChildToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.updateChildToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.updateChildToolStripMenuItem.Text = "Update Child";
             this.updateChildToolStripMenuItem.Click += new System.EventHandler(this.updateChildToolStripMenuItem_Click);
             // 
             // deleteChildToolStripMenuItem
             // 
             this.deleteChildToolStripMenuItem.Name = "deleteChildToolStripMenuItem";
-            this.deleteChildToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.deleteChildToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.deleteChildToolStripMenuItem.Text = "Delete Child";
             this.deleteChildToolStripMenuItem.Click += new System.EventHandler(this.deleteChildToolStripMenuItem_Click);
             // 

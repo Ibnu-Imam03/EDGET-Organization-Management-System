@@ -83,8 +83,8 @@ namespace EDGET.Presentation
 
         private void btnEvents_Click(object sender, EventArgs e)
         {
-            frmManageEventRecords frm = new frmManageEventRecords();
-            frm.Show();
+            pnlSidebar.Visible = false;
+            LoadFormInPanel(new frmListEventRecords());
         }
     }
 }

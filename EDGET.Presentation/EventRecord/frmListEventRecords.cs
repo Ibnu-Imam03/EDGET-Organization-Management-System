@@ -72,17 +72,18 @@ namespace EDGET.Presentation.EventRecord
             if (kryptonDataGridView1.CurrentRow == null)
                 return;
 
-            int ID = Convert.ToInt32(
-                kryptonDataGridView1.CurrentRow.Cells["EventRecordID"].Value);
+            int ID = Convert.ToInt32(kryptonDataGridView1.CurrentRow.Cells["EventRecordID"].Value);
+            frmAddEditEvent frm = new frmAddEditEvent(ID);
+            frm.ShowDialog();
 
-         
 
             frmListEventRecords_Load(null, null);
         }
 
         private void btnAddNew_Click(object sender, EventArgs e)
         {
-
+            frmAddEditEvent frm = new frmAddEditEvent();
+            frm.ShowDialog();
 
             frmListEventRecords_Load(null, null);
         }

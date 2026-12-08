@@ -99,6 +99,12 @@
     <Compile Include="Children\frmShowChildren.Designer.cs">
       <DependentUpon>frmShowChildren.cs</DependentUpon>
     </Compile>
+    <Compile Include="EventRecord\frmAddEditEvent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EventRecord\frmAddEditEvent.Designer.cs">
+      <DependentUpon>frmAddEditEvent.cs</DependentUpon>
+    </Compile>
     <Compile Include="EventRecord\frmListEventRecords.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -181,6 +187,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Children\frmShowChildren.resx">
       <DependentUpon>frmShowChildren.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EventRecord\frmAddEditEvent.resx">
+      <DependentUpon>frmAddEditEvent.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="EventRecord\frmListEventRecords.resx">
       <DependentUpon>frmListEventRecords.cs</DependentUpon>

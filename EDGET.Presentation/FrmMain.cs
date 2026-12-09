@@ -1,5 +1,6 @@
 ﻿
 using EDGET.Business;
+using EDGET.Presentation.Academic;
 using EDGET.Presentation.Children;
 using EDGET.Presentation.EventRecord;
 using EDGET.Presentation.Family;
@@ -85,6 +86,17 @@ namespace EDGET.Presentation
         {
             pnlSidebar.Visible = false;
             LoadFormInPanel(new frmListEventRecords());
+        }
+
+        private void btnAcademic_Click(object sender, EventArgs e)
+        {
+            pnlSidebar.Visible = false;
+            LoadFormInPanel(new frmListOfAcadamic());
+        }
+
+        private void btnZiyara_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

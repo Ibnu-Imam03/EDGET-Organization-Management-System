@@ -167,6 +167,7 @@
             this.btnZiyara.TabIndex = 6;
             this.btnZiyara.Values.DropDownArrowColor = System.Drawing.Color.Empty;
             this.btnZiyara.Values.Text = "Ziyara";
+            this.btnZiyara.Click += new System.EventHandler(this.btnZiyara_Click);
             // 
             // btnFinance
             // 
@@ -197,6 +198,7 @@
             this.btnAcademic.TabIndex = 4;
             this.btnAcademic.Values.DropDownArrowColor = System.Drawing.Color.Empty;
             this.btnAcademic.Values.Text = "Academic";
+            this.btnAcademic.Click += new System.EventHandler(this.btnAcademic_Click);
             // 
             // btnChildren
             // 

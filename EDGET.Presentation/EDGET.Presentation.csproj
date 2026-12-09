@@ -81,6 +81,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Academic\frmAddEditAcadamic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Academic\frmAddEditAcadamic.Designer.cs">
+      <DependentUpon>frmAddEditAcadamic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Academic\frmListOfAcadamic.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Academic\frmListOfAcadamic.Designer.cs">
+      <DependentUpon>frmListOfAcadamic.cs</DependentUpon>
+    </Compile>
     <Compile Include="Children\AddEditChildren.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -179,6 +191,9 @@
     <Compile Include="Person\UserControle\UC_PersonInfo.Designer.cs">
       <DependentUpon>UC_PersonInfo.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Academic\frmListOfAcadamic.resx">
+      <DependentUpon>frmListOfAcadamic.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Children\AddEditChildren.resx">
       <DependentUpon>AddEditChildren.cs</DependentUpon>
     </EmbeddedResource>
